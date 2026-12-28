@@ -1,0 +1,14 @@
+D:\TAP\Dotnet\Basics\Oops\Abstraction\abstract\bin\Debug\net10.0\abstract.exe
+D:\TAP\Dotnet\Basics\Oops\Abstraction\abstract\bin\Debug\net10.0\abstract.deps.json
+D:\TAP\Dotnet\Basics\Oops\Abstraction\abstract\bin\Debug\net10.0\abstract.runtimeconfig.json
+D:\TAP\Dotnet\Basics\Oops\Abstraction\abstract\bin\Debug\net10.0\abstract.dll
+D:\TAP\Dotnet\Basics\Oops\Abstraction\abstract\bin\Debug\net10.0\abstract.pdb
+D:\TAP\Dotnet\Basics\Oops\Abstraction\abstract\obj\Debug\net10.0\abstract.GeneratedMSBuildEditorConfig.editorconfig
+D:\TAP\Dotnet\Basics\Oops\Abstraction\abstract\obj\Debug\net10.0\abstract.AssemblyInfoInputs.cache
+D:\TAP\Dotnet\Basics\Oops\Abstraction\abstract\obj\Debug\net10.0\abstract.AssemblyInfo.cs
+D:\TAP\Dotnet\Basics\Oops\Abstraction\abstract\obj\Debug\net10.0\abstract.csproj.CoreCompileInputs.cache
+D:\TAP\Dotnet\Basics\Oops\Abstraction\abstract\obj\Debug\net10.0\abstract.dll
+D:\TAP\Dotnet\Basics\Oops\Abstraction\abstract\obj\Debug\net10.0\refint\abstract.dll
+D:\TAP\Dotnet\Basics\Oops\Abstraction\abstract\obj\Debug\net10.0\abstract.pdb
+D:\TAP\Dotnet\Basics\Oops\Abstraction\abstract\obj\Debug\net10.0\abstract.genruntimeconfig.cache
+D:\TAP\Dotnet\Basics\Oops\Abstraction\abstract\obj\Debug\net10.0\ref\abstract.dll

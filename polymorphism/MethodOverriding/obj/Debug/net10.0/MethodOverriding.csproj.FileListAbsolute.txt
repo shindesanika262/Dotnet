@@ -1,0 +1,14 @@
+D:\TAP\Dotnet\Basics\Oops\polymorphism\MethodOverriding\obj\Debug\net10.0\MethodOverriding.GeneratedMSBuildEditorConfig.editorconfig
+D:\TAP\Dotnet\Basics\Oops\polymorphism\MethodOverriding\obj\Debug\net10.0\MethodOverriding.AssemblyInfoInputs.cache
+D:\TAP\Dotnet\Basics\Oops\polymorphism\MethodOverriding\obj\Debug\net10.0\MethodOverriding.AssemblyInfo.cs
+D:\TAP\Dotnet\Basics\Oops\polymorphism\MethodOverriding\obj\Debug\net10.0\MethodOverriding.csproj.CoreCompileInputs.cache
+D:\TAP\Dotnet\Basics\Oops\polymorphism\MethodOverriding\bin\Debug\net10.0\MethodOverriding.exe
+D:\TAP\Dotnet\Basics\Oops\polymorphism\MethodOverriding\bin\Debug\net10.0\MethodOverriding.deps.json
+D:\TAP\Dotnet\Basics\Oops\polymorphism\MethodOverriding\bin\Debug\net10.0\MethodOverriding.runtimeconfig.json
+D:\TAP\Dotnet\Basics\Oops\polymorphism\MethodOverriding\bin\Debug\net10.0\MethodOverriding.dll
+D:\TAP\Dotnet\Basics\Oops\polymorphism\MethodOverriding\bin\Debug\net10.0\MethodOverriding.pdb
+D:\TAP\Dotnet\Basics\Oops\polymorphism\MethodOverriding\obj\Debug\net10.0\MethodOverriding.dll
+D:\TAP\Dotnet\Basics\Oops\polymorphism\MethodOverriding\obj\Debug\net10.0\refint\MethodOverriding.dll
+D:\TAP\Dotnet\Basics\Oops\polymorphism\MethodOverriding\obj\Debug\net10.0\MethodOverriding.pdb
+D:\TAP\Dotnet\Basics\Oops\polymorphism\MethodOverriding\obj\Debug\net10.0\MethodOverriding.genruntimeconfig.cache
+D:\TAP\Dotnet\Basics\Oops\polymorphism\MethodOverriding\obj\Debug\net10.0\ref\MethodOverriding.dll

@@ -1,0 +1,14 @@
+D:\TAP\Dotnet\Basics\inheritance\inherittryout\obj\Debug\net10.0\inherittryout.GeneratedMSBuildEditorConfig.editorconfig
+D:\TAP\Dotnet\Basics\inheritance\inherittryout\obj\Debug\net10.0\inherittryout.AssemblyInfoInputs.cache
+D:\TAP\Dotnet\Basics\inheritance\inherittryout\obj\Debug\net10.0\inherittryout.AssemblyInfo.cs
+D:\TAP\Dotnet\Basics\inheritance\inherittryout\obj\Debug\net10.0\inherittryout.csproj.CoreCompileInputs.cache
+D:\TAP\Dotnet\Basics\inheritance\inherittryout\bin\Debug\net10.0\inherittryout.exe
+D:\TAP\Dotnet\Basics\inheritance\inherittryout\bin\Debug\net10.0\inherittryout.deps.json
+D:\TAP\Dotnet\Basics\inheritance\inherittryout\bin\Debug\net10.0\inherittryout.runtimeconfig.json
+D:\TAP\Dotnet\Basics\inheritance\inherittryout\bin\Debug\net10.0\inherittryout.dll
+D:\TAP\Dotnet\Basics\inheritance\inherittryout\bin\Debug\net10.0\inherittryout.pdb
+D:\TAP\Dotnet\Basics\inheritance\inherittryout\obj\Debug\net10.0\inherittryout.dll
+D:\TAP\Dotnet\Basics\inheritance\inherittryout\obj\Debug\net10.0\refint\inherittryout.dll
+D:\TAP\Dotnet\Basics\inheritance\inherittryout\obj\Debug\net10.0\inherittryout.pdb
+D:\TAP\Dotnet\Basics\inheritance\inherittryout\obj\Debug\net10.0\inherittryout.genruntimeconfig.cache
+D:\TAP\Dotnet\Basics\inheritance\inherittryout\obj\Debug\net10.0\ref\inherittryout.dll
