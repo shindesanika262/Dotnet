@@ -1,0 +1,6 @@
+Important Points of Internal Class in C#
+1. internal is an access modifier in C#.
+2. An internal class can be accessed within the same assembly.
+3. It cannot be directly accessed from another assembly.
+4. A class declared inside a namespace is internal by default.
+5. We use the internal keyword to restrict access to the same assembly.

@@ -1,0 +1,6 @@
+5. Important Points in Simple English
+1. Sealed is a keyword in C#.
+2. A sealed class cannot be inherited.
+3. We can create an object of a sealed class.
+4. A sealed class can contain methods and properties.
+5. It is used to stop inheritance.
